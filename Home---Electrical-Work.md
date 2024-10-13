@@ -1,0 +1,1 @@
+all information about electrical work which should be persistant
