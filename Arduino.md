@@ -29,7 +29,7 @@ Example: **ya0z**, switch a/1 will no be switched and train goes straight. **ya1
 # Motor Driver
 if first character is "a-j" it is interpreted as motor driver command, 25 available. valid commands are p.e. **adfz, adbz, adsz, a33z**.
 - character position 0: **a-j**, defines channel 1-5, subchannel A or B, overall 25 possible
-- character position 1: **d**, specify direction, followed by character position 2: **b** for backward (counterclockwise), **f** for forward (clockwise), or **s ** for stop.
+- character position 1: **d**, specify direction, followed by character position 2: **b** for backward (counterclockwise), **f** for forward (clockwise), or **s** for stop.
 - character position 1 and 2: numeric number **0-99** defines drivespeed (roughly 255/99) -> see SpeedArray
 - character position 3: **z** will close the command     
 
