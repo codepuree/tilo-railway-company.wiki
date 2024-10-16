@@ -1,4 +1,4 @@
-##Available Messages send from Script to website
+## Available Messages send from Script to website
 
 ###speed
 Description: Target Speed used for Slider
