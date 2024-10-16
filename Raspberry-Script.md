@@ -52,7 +52,9 @@
 
 
 ============================================================================
-# functions and description
+## functions and description
+
+# C O N T R O L / M A I N
 
 **ControlRunner**
 - Description: performs an arduino loop with controlCycleDuration
@@ -108,6 +110,1210 @@
 
 **canSwitch**
 - Description: will return if allowed to send switches depending from train position (sensor released). llow setSwitches only at specific locations of track (most far away) to operate secure.
+
+
+# M E N U
+
+**SwitchDoCircle**
+- Description: will always synchronize in- and outbound switch and set command to switch closed circles to turnouts
+
+
+**SetSimpleMode**
+- Description: manual mode, no speed ramp, take over all inputs as set, comparable with usual controls via input unit for model railways, no smarts
+
+
+**SetAuto**
+- Description: stop all trains if trains are moving, disable round robin, set auto to active, disable manual mode. no effect for Round Robin, Round Robin can override
+
+
+**SwitchRandomDirection**
+- Description: do as described in title
+
+
+**SwitchRandomTrack**
+- Description: do as described in title
+
+
+**SwitchRandomRounds**
+- Description: do as described in title
+
+
+**SetMaxRoundsInt**
+- Description: do as described in title
+
+
+**SetMinRoundsInt**
+- Description: do as described in title
+
+
+**SwitchRoundRobin**
+- Description: enables roundrobin, sends message to website to change visuals
+
+
+**SwitchLightTunnel**
+- Description: will turn on the service light in tunnel and back of station wall (lower level
+
+# B L O C K S
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
 
 
 ****
