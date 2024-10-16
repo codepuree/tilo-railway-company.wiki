@@ -19,6 +19,7 @@ While **a-j** acts as motor driver command and will be explained below in detail
 - **r**: is used to reset the arduino. only valid command is **rstz**
 - **y**: is interpreted as junction (Y) command and will execute junction()
 - **x**: is interpreted as signal manipulation attempt for independet arduino nano
+- **w**: Arduino will send corresponding states to connected client (raspberry pi)
 
 # Junction
 character position 1: "a-f" will define turnout 1-6. character position 2: 0 or 1 will define direction of switch (0 for straight, outer raduis, 1 for branch change, inner direction). character position 3: "z" will close the command.
@@ -35,3 +36,11 @@ Signal is Sensor activated and by default will turn red for couple seconds (7), 
 Time dependency can be override by sending a command.
 - **XA0Z or XA1Z** to permanently turn **green off (0) or on (1)**
 - **XB0Z or XB1Z** to permanently turn **red off (0) or on (1)**
+
+# Send States
+if first charachter is **w**, states will be send.
+- **wsez**: send Sensor States.
+- **wswz**: send Junction States.
+- **wblz**: send Block States / Direction per Block.
+- **wspz**: send Speed States per Block. 
+- **wsiz**: send Signal States. 
