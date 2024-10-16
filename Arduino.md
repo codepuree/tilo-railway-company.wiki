@@ -21,6 +21,9 @@ While **a-j** acts as motor driver command and will be explained below in detail
 - **x**: is interpreted as signal manipulation attempt for independet arduino nano
 
 # Junction
+character position 1: "a-f" will define turnout 1-6. character position 2: 0 or 1 will define direction of switch (0 for straight, outer raduis, 1 for branch change, inner direction). character position 3: "z" will close the command.
+
+Example: **ya0z**, switch a/1 will no be switched and train goes straight. **ya1z**, switch a/1 will be switched and train will turn and go to branch line.
 
 # Motor Driver
 
