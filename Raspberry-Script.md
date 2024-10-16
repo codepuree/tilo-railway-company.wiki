@@ -1,4 +1,4 @@
-# Available Messages send from Script to website
+# PublishMessage from Script to website
 
 
 
