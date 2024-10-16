@@ -4,10 +4,6 @@
 - [Kommunkationsschema_untere Ebene_webseite.pdf](https://github.com/user-attachments/files/17396307/Kommunkationsschema_untere.Ebene_webseite.pdf)
 
 
-![image](https://github.com/user-attachments/assets/a4c4e31d-9757-474d-8245-83f6bd0e3a5d)
-![image](https://github.com/user-attachments/assets/877ea5a7-9def-4974-ae66-34145430b4ef)
-![image](https://github.com/user-attachments/assets/15f6e531-64e0-4dfe-968e-77639af58cae)
-
 ## Arduino Codes
 
 always 4 digits long.
@@ -20,6 +16,10 @@ While **a-j** acts as motor driver command and will be explained below in detail
 - **y**: is interpreted as junction (Y) command and will execute junction()
 - **x**: is interpreted as signal manipulation attempt for independet arduino nano
 - **w**: Arduino will send corresponding states to connected client (raspberry pi)
+
+![image](https://github.com/user-attachments/assets/a4c4e31d-9757-474d-8245-83f6bd0e3a5d)
+![image](https://github.com/user-attachments/assets/877ea5a7-9def-4974-ae66-34145430b4ef)
+![image](https://github.com/user-attachments/assets/15f6e531-64e0-4dfe-968e-77639af58cae)
 
 # Junction
 character position 1: "a-f" will define turnout 1-6. character position 2: 0 or 1 will define direction of switch (0 for straight, outer raduis, 1 for branch change, inner direction). character position 3: "z" will close the command.
