@@ -49,3 +49,140 @@
 - Description: indicate progress of next train during round robin
 - Value: int
 
+
+
+============================================================================
+# available functions and description
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
+****
+- Description: 
+
+
