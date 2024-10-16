@@ -52,62 +52,62 @@
 
 
 ============================================================================
-# available functions and description
+# functions and description
 
-****
-- Description: 
-
-
-****
-- Description: 
+**ControlRunner**
+- Description: performs an arduino loop with controlCycleDuration
 
 
-****
-- Description: 
+**Control**
+- Description: run in a short interval (main loop function)
 
 
-****
-- Description: 
+**ControlRoundRobin**
+- Description:  same as Control but with special adjustments for round robin (main function during round robin)
 
 
-****
-- Description: 
+**PrintAll**
+- Description: just a function to print status of all values
 
 
-****
-- Description: 
+**adjustSpeed**
+- Description: for Speed regulation during normal (all) modes (gets blocks with 4 strings)
 
 
-****
-- Description: 
+**adjustSpeedPerBlock**
+- Description: for Speed regulation during RoundRobin only (gets only one block
 
 
-****
-- Description: 
+**SetBrake**
+- Description: set flag to brake
 
 
-****
-- Description: 
+**SetDirection**
+- Description: sets the direction
 
 
-****
-- Description: 
+**SetActualSpeed**
+- Description: sets the speed (no speedramp, direct speed setting, for manual mode)
 
 
-****
-- Description: 
+**SetSpeed**
+- Description: sets the speed (default case, auto mode, speed ramp)
 
 
-****
-- Description: 
+**SetTrack**
+- Description: sets the track
 
 
-****
-- Description: 
+**isDriveable**
+- Description: checks wheather a train can drive and main loop can start
 
 
-****
-- Description: 
+**allTrainsStopped**
+- Description: returns boolean wheter train is stopped or not
+
+
+**canSwitch**
+- Description: will return if allowed to send switches depending from train position (sensor released). llow setSwitches only at specific locations of track (most far away) to operate secure.
 
 
 ****
