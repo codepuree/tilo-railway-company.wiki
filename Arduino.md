@@ -16,9 +16,9 @@ last character acts as stop character and is always **z**.
 first character can be either **r, y, x, w, a, b, c, d, e, f, g, h, i, j**.
 While **a-j** acts as motor driver command and will be explained below in detail, characters **r, y, x** have special meanings.
 
-**r**: is used to reset the arduino. only valid command is **rstz**
-**y**: is interpreted as junction (Y) command and will execute junction()
-**x**: is interpreted as signal manipulation attempt for independet arduino nano
+- **r**: is used to reset the arduino. only valid command is **rstz**
+- **y**: is interpreted as junction (Y) command and will execute junction()
+- **x**: is interpreted as signal manipulation attempt for independet arduino nano
 
 # Junction
 
@@ -30,5 +30,5 @@ _Note: The signals inside the station are fully dependet of direction selection 
 
 Signal is Sensor activated and by default will turn red for couple seconds (7), if sensors **S18, S19** will be released (for at least 200ms).
 Time dependency can be override by sending a command.
-**XA0Z or XA1Z** to permanently turn **green off (0) or on (1)**
-**XB0Z or XB1Z** to permanently turn **red off (0) or on (1)**
+- **XA0Z or XA1Z** to permanently turn **green off (0) or on (1)**
+- **XB0Z or XB1Z** to permanently turn **red off (0) or on (1)**
