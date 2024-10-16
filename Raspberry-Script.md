@@ -2,8 +2,8 @@
 
 ## Speed Indication
 ### speed
-Description: Target Speed used for Slider
-Value: int
+ - Description: Target Speed used for Slider
+- Value: int
 
 ### actualspeed
 Description: Actual Speed used for Slider Background
