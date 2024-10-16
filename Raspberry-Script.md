@@ -256,10 +256,6 @@
 - Description: reset SensorTime to init values and start over
 
 
-**sendSensors**
-- Description: send state of sensors wot website (for visualization)
-
-
 # A R D U I N O
 
 **resetArduino**
@@ -299,5 +295,41 @@
 - Description: publish message to all listeners and update variable
 
 
-****
-- Description: 
+**sendInvalidVelocity**
+- Description: reset velocity display while round robin is running
+
+
+**SendMapVisuals**
+- Description: send messages to all websites to synchronize map visualization. Track, Signals... 
+
+
+**sendSensors**
+- Description: send state of sensors wot website (for visualization)
+
+
+**markTrainPosition**
+- Description: for  R O U N D  R O B I N . Front and blocked sensors are marked
+
+
+**blockPositions**
+- Description: will set Position and length of Train in trainPos (R O U N D  R O B I N)
+
+
+**releasePositions**
+- Description: will delete Position and length of Train in trainPos (R O U N D  R O B I N)
+
+
+**listPosition**
+- Description: will return index in array and return to start after overflow (R O U N D  R O B I N)
+
+
+**noTrainOnSensor**
+- Description: will return state if sensor is potentially blocked by train / or train near by (R O U N D  R O B I N)
+
+
+**whichTrainOnSensor**
+- Description: will return type of train which is on sensor (R O U N D  R O B I N)
+
+
+**getBlockPositionFromSensor**
+- Description: returns index of block (based on sensorslist) depending on (index of)released sensor(for Forward Direction) (R O U N D  R O B I N)
