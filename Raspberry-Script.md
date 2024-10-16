@@ -156,84 +156,88 @@
 # B L O C K S
 
 
-****
-- Description: 
+**setBlocksDirection**
+- Description: sets the direction for all blocks
 
 
-****
-- Description: 
+**setBlocksSpeed**
+- Description: sets the speed for all blocks
 
 
-****
-- Description: 
+**setBlockSpeed**
+- Description: sets the speed for one block (used in RoundRobin)
 
 
-****
-- Description: 
+**setSwitches**
+- Description: sets all switches for inbound and outbound direction
 
 
-****
-- Description: 
+**getBlock**
+- Description: return block letter for direction and speed (a,b,c,d,f,g and so on)
 
 
-****
-- Description: 
+**getSwitchLocation**
+- Description: return "o" or "w" to decide which switches should operate
 
 
-****
-- Description: 
+**getInactiveBlocks**
+- Description: returns a string of inactive blocks, based on allBlocks defined in the begin of  B L O C K S  section
 
 
-****
-- Description: 
+**resetInactiveBlocks**
+- Description: set all inactive blocks to speed = 0 and direction 's'
 
 
-****
-- Description: 
+**blockClear**
+- Description: returns if train can safely leave the station
 
 
-****
-- Description: 
+# A U T O M A T I C
+
+**setRandomRounds**
+- Description: sets a random amount of rounds between minRounds and maxRounds
 
 
-****
-- Description: 
+**setRandomDirection**
+- Description: sets a random Direction
 
 
-****
-- Description: 
+**setOrderTrack**
+- Description: sets a ordered Track. a -> b -> c -> d -> a
 
 
-****
-- Description: 
+**velocity**
+- Description: is the main function to measure alls velocitys for the sensors
 
 
-****
-- Description: 
+**getVelocity**
+- Description: measures velocity between sensprs
 
 
-****
-- Description: 
+**averageSpeed**
+- Description: calculates mean of last values (depends on length of average list)
 
 
-****
-- Description: 
+**averageSpeedExcludeOutliers**
+- Description: same as Average Speed but exlude largest Outlier
 
 
-****
-- Description: 
+**resetAutoFlags**
+- Description: reset all Flags for Automatic Mode.
 
 
-****
-- Description: 
+# S E N S O R S
+
+**getSensors**
+- Description: receive list of Sensors, reverse order if needed and cut it to length
 
 
-****
-- Description: 
+**getDistances**
+- Description: receive list of Sensors, revere order if needed and cut it to length
 
 
-****
-- Description: 
+**setSensorList**
+- Description: creates depending on actual blocks the sensor list with defined order referring distances
 
 
 ****
