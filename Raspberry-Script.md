@@ -22,11 +22,11 @@
 - Description: direction "f" or "b" to indicate (counter)clockwise on map
 - Value: string
 
-**whitesensor**
+**sensorInactive**
 - Description: sensor number to indicate sensor which should be visualized white on map
 - Value: int
 
-**yellowsensor**
+**sensorActive**
 - Description: sensor number to indicate sensor which should be visualized yellow on map
 - Value: int
 
