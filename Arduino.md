@@ -4,7 +4,7 @@
 - [Kommunkationsschema_untere Ebene_webseite.pdf](https://github.com/user-attachments/files/17396307/Kommunkationsschema_untere.Ebene_webseite.pdf)
 
 
-## Arduino Codes
+# Arduino Codes
 
 always 4 digits long.
 last character acts as stop character and is always **z**.
@@ -21,12 +21,12 @@ While **a-j** acts as motor driver command and will be explained below in detail
 ![image](https://github.com/user-attachments/assets/877ea5a7-9def-4974-ae66-34145430b4ef)
 ![image](https://github.com/user-attachments/assets/15f6e531-64e0-4dfe-968e-77639af58cae)
 
-# Junction
+## Junction
 character position 1: "a-f" will define turnout 1-6. character position 2: 0 or 1 will define direction of switch (0 for straight, outer raduis, 1 for branch change, inner direction). character position 3: "z" will close the command.
 
 Example: **ya0z**, switch a/1 will no be switched and train goes straight. **ya1z**, switch a/1 will be switched and train will turn and go to branch line.
 
-# Motor Driver
+## Motor Driver
 if first character is "a-j" it is interpreted as motor driver command, 25 available. valid commands are p.e. **adfz, adbz, adsz, a33z**.
 - character position 0: **a-j**, defines channel 1-5, subchannel A or B, overall 25 possible
 - character position 1: **d**, specify direction, followed by character position 2: **b** for backward (counterclockwise), **f** for forward (clockwise), or **s** for stop.
@@ -36,7 +36,7 @@ if first character is "a-j" it is interpreted as motor driver command, 25 availa
 _Note: For channels i and j PWM not possible (digital pin only). Any speedstate (0-99) is translated to **HIGH**._
 
 
-# Signal
+## Signal
 The Signals outside the station are controlled from independet arduino nano. 
 _Note: The signals inside the station are fully dependet of direction selection made by motor driver settings and can not be manually manipulated._
 
@@ -45,7 +45,7 @@ Time dependency can be override by sending a command.
 - **XA0Z or XA1Z** to permanently turn **green off (0) or on (1)**
 - **XB0Z or XB1Z** to permanently turn **red off (0) or on (1)**
 
-# Send States
+## Send States
 if first charachter is **w**, states will be send.
 - **wsez**: send Sensor States.
 - **wswz**: send Junction States.
