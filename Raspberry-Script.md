@@ -54,7 +54,7 @@
 ============================================================================
 ## functions and description
 
-# C O N T R O L / M A I N
+# Control / Main
 
 **ControlRunner**
 - Description: performs an arduino loop with controlCycleDuration
@@ -112,7 +112,7 @@
 - Description: will return if allowed to send switches depending from train position (sensor released). llow setSwitches only at specific locations of track (most far away) to operate secure.
 
 
-# M E N U
+# Menu
 
 **SwitchDoCircle**
 - Description: will always synchronize in- and outbound switch and set command to switch closed circles to turnouts
@@ -153,7 +153,7 @@
 **SwitchLightTunnel**
 - Description: will turn on the service light in tunnel and back of station wall (lower level
 
-# B L O C K S
+# Blocks
 
 
 **setBlocksDirection**
@@ -192,7 +192,7 @@
 - Description: returns if train can safely leave the station
 
 
-# A U T O M A T I C
+# Automatic
 
 **setRandomRounds**
 - Description: sets a random amount of rounds between minRounds and maxRounds
@@ -226,7 +226,7 @@
 - Description: reset all Flags for Automatic Mode.
 
 
-# S E N S O R S
+# Sensors
 
 **getSensors**
 - Description: receive list of Sensors, reverse order if needed and cut it to length
@@ -256,7 +256,7 @@
 - Description: reset SensorTime to init values and start over
 
 
-# A R D U I N O
+# Arduino
 
 **resetArduino**
 - Description: resets Arduino
@@ -281,7 +281,7 @@
 **EmergencyStop2Arduino**
 - Description: stops all tracks
 
-# M I S C
+# Misc
 
 **absolute**
 - Description: returns the absolute value of x-y
