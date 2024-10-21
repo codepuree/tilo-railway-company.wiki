@@ -1,7 +1,10 @@
 -
-- [Kommunkationsschema_untere Ebene.pdf](https://github.com/user-attachments/files/17396302/Kommunkationsschema_untere.Ebene.pdf)
-- [Kommunkationsschema_obere Ebene.pdf](https://github.com/user-attachments/files/17396306/Kommunkationsschema_obere.Ebene.pdf)
-- [Kommunkationsschema_untere Ebene_webseite.pdf](https://github.com/user-attachments/files/17396307/Kommunkationsschema_untere.Ebene_webseite.pdf)
+- 
+[Kommunkationsschema_obere Ebene.pdf](https://github.com/user-attachments/files/17463372/Kommunkationsschema_obere.Ebene.pdf)
+[Kommunkationsschema_untere Ebene.pdf](https://github.com/user-attachments/files/17463374/Kommunkationsschema_untere.Ebene.pdf)
+[Kommunkationsschema_untere Ebene_webseite.pdf](https://github.com/user-attachments/files/17463376/Kommunkationsschema_untere.Ebene_webseite.pdf)
+[Setting up your Raspberry Pi _ Raspberry Pi Projects.pdf](https://github.com/user-attachments/files/17463377/Setting.up.your.Raspberry.Pi._.Raspberry.Pi.Projects.pdf)
+
 
 
 # Arduino Codes
